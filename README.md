@@ -64,7 +64,7 @@ Black-screen and unchanged-image monitoring have been removed from the normal bu
 
 ## Feedback and contact
 
-Please include your OBS, Windows and plugin versions, steps to reproduce, expected and actual results, and relevant logs with private information removed. For video issues, include SDR/HDR, scene contents, overlays and the live diagnostic values.
+Please include your OBS, Windows and plugin versions, steps to reproduce, expected and actual results, and relevant logs with private information removed.
 
 - **Discord:** `lvnula`
 - **Email:** `lvnula@proton.me`

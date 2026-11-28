@@ -1,4 +1,9 @@
-# Generated builds and dependencies only. Source files are tracked by default.
+# Local project notes
+/AGENTS.md
+/ARCHITECTURE.md
+/DESIGN.md
+
+# Generated builds and dependencies
 /build_*/
 /build/
 /.deps/
